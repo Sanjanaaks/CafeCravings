@@ -1,5 +1,7 @@
 # 🎯 Cafe Craving App — UX Case Study
 
+Prototype Link: https://www.figma.com/design/I5Rlo5viDrHL6N3t9e7FO4/cafeCravings?node-id=0-1&t=xtbugQNV30QqfVIU-1
+
 **UX Case Study · 2024**
 **Redesigning college canteen ordering to eliminate queue chaos**
 
